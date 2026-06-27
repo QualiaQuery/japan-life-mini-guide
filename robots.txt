@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://qualiaquery.github.io/japan-life-mini-guide/sitemap.xml

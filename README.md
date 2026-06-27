@@ -2,6 +2,8 @@
 
 A small static website for Filipino / Tagalog readers who need simple daily-life tips for travel, short stays, or a new life in Japan.
 
+Public site: https://qualiaquery.github.io/japan-life-mini-guide/
+
 The first language is Filipino. Public descriptions mention both Filipino / Tagalog, while article body text uses Filipino / Tagalog with simple English in a clear, friendly Taglish style.
 
 The site covers practical everyday topics such as konbini, 100 yen shops, trains, IC cards, coin laundry, ATMs, seasonal items, common signs, and useful Japanese words. It does not cover visa, legal, tax, or medical judgment topics.
@@ -121,19 +123,17 @@ When a translation is ready:
 
 Never link to a translated page before that page exists.
 
-## Public URL checklist
+## Public URL
 
-The current `sitemap.xml`, `robots.txt`, and article `og:url` values are placeholders or local relative values because the public URL is not decided yet.
+The production URL is:
 
-After the final GitHub Pages URL is known:
+```text
+https://qualiaquery.github.io/japan-life-mini-guide/
+```
 
-1. Replace `https://example.com/` in `sitemap.xml` with the full public base URL.
-2. Replace the placeholder sitemap URL in `robots.txt`.
-3. Change each OGP URL to its absolute public URL.
-4. Add absolute canonical URLs if canonical tags are introduced.
-5. Recheck project-page paths such as `/repository-name/fil/`.
+The same base URL is used in `sitemap.xml`, `robots.txt`, each page's `og:url`, and each canonical link. Internal navigation remains relative so the site continues to work as a GitHub Pages project site.
 
-Canonical tags are intentionally omitted until the public URL is fixed.
+If the production URL changes later, update all four locations together and recheck project-page paths.
 
 ## Editorial policy
 

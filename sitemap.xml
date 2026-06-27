@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace https://example.com/ with the final GitHub Pages URL after publishing. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://example.com/</loc></url>
-  <url><loc>https://example.com/fil/</loc></url>
-  <url><loc>https://example.com/fil/guides/konbini-cheap-food.html</loc></url>
-  <url><loc>https://example.com/fil/guides/coin-laundry.html</loc></url>
-  <url><loc>https://example.com/fil/guides/useful-100yen-items.html</loc></url>
-  <url><loc>https://example.com/fil/guides/train-basics.html</loc></url>
-  <url><loc>https://example.com/fil/guides/ic-card.html</loc></url>
-  <url><loc>https://example.com/fil/guides/winter-items.html</loc></url>
-  <url><loc>https://example.com/fil/guides/summer-heat.html</loc></url>
-  <url><loc>https://example.com/fil/guides/konbini-atm.html</loc></url>
-  <url><loc>https://example.com/fil/guides/useful-japanese-konbini.html</loc></url>
-  <url><loc>https://example.com/fil/guides/common-signs.html</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/fil/</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/fil/guides/konbini-cheap-food.html</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/fil/guides/coin-laundry.html</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/fil/guides/useful-100yen-items.html</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/fil/guides/train-basics.html</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/fil/guides/ic-card.html</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/fil/guides/winter-items.html</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/fil/guides/summer-heat.html</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/fil/guides/konbini-atm.html</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/fil/guides/useful-japanese-konbini.html</loc></url>
+  <url><loc>https://qualiaquery.github.io/japan-life-mini-guide/fil/guides/common-signs.html</loc></url>
 </urlset>
